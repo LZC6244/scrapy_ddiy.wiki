@@ -12,5 +12,5 @@
 - ...
 
 #### 已完成爬虫题目目录
-- [001](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-001)
-- [002](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-002)
+- [爬虫-基础1](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-%E5%9F%BA%E7%A1%801)
+- [爬虫-基础2](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-%E5%9F%BA%E7%A1%802)
