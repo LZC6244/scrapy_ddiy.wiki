@@ -2,7 +2,7 @@
 
 #### 关于cookie
 为了避免频繁手动抓包获取 cookie 的繁琐  
-写了个[脚本](https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/spiders/GlidedSky/get_glided_sky_cookie.py)自动获取 cookie 并将 cookie 存入Redis 方便调试  
+写了个[脚本](https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/spiders/GlidedSky/get_glided_sky_cookie.py)自动获取 cookie 并将 cookie 存入 Redis 方便调试（直接运行即可）  
 写了个中间件用于判断 cookie 是否失效
 
 #### 共勉
