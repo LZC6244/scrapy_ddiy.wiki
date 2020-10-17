@@ -10,4 +10,4 @@ http://www.glidedsky.com/level/crawler-basic-2
 在这里我使用的是scrapy，且在访问首页时实时获取总页数
 
 #### 代码传送门
-https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/spiders/GlidedSky/glided_sky_002.py
+[click here](https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/spiders/GlidedSky/glided_sky_002.py)
