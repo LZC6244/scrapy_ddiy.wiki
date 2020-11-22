@@ -14,6 +14,6 @@
 - ...
 
 #### 已完成爬虫题目目录
-- [GlidedSky 爬虫 基础1](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-001)
-- [GlidedSky 爬虫 基础2](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-002)
+- [GlidedSky 爬虫 基础1](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-%E5%9F%BA%E7%A1%801)
+- [GlidedSky 爬虫 基础2](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-%E5%9F%BA%E7%A1%802)
 - [GlidedSky 爬虫 ip反爬1和2](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-ip%E5%8F%8D%E7%88%AC1%E5%92%8C2)
