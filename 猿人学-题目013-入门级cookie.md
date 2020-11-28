@@ -18,7 +18,7 @@ http://match.yuanrenxue.com/match/13
 
     ![](https://raw.githubusercontent.com/wiki/LZC6244/scrapy_ddiy/imgs/yuanrenxue/013/20201124211413.png) 
 
-5. 这段 cookie 生成较简单，随意出来即可，在这里我选择的使用正则匹配出来
+5. 这段 cookie 生成较简单，随意处理即可，在这里我选择的使用正则匹配出来
 
 
 最后，本文 [python 解题代码传送门](https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/spiders/yuanrenxue/yuanrenxue_013.py)
