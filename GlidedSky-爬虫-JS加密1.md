@@ -22,7 +22,7 @@ http://www.glidedsky.com/level/crawler-javascript-obfuscation-1
 
 
 #### 有趣的知识点
-如果你在跟调用栈的时候，跟到最上层，你会发现这是否 jsfuck 混淆，如下所示  
+如果你在跟调用栈的时候，跟到最上层，你会发现这是个 jsfuck 混淆，如下所示  
 ![](https://raw.githubusercontent.com/wiki/LZC6244/scrapy_ddiy/imgs/gidedsky/005/20210209201043.png)  
 
 怎么还原呢？  
