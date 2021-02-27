@@ -18,3 +18,4 @@
 - [GlidedSky 爬虫 基础2](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-%E5%9F%BA%E7%A1%802)
 - [GlidedSky 爬虫 ip反爬1和2](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-ip%E5%8F%8D%E7%88%AC1%E5%92%8C2)
 - [GlidedSky 爬虫 JS加密1](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-JS%E5%8A%A0%E5%AF%861)
+- [GlidedSky 爬虫 雪碧图1](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-%E9%9B%AA%E7%A2%A7%E5%9B%BE1)
