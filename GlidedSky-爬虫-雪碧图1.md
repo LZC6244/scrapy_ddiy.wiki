@@ -1,5 +1,5 @@
 ### 题目链接
-http://www.glidedsky.com/level/web/crawler-sprite-image-1
+http://www.glidedsky.com/level/crawler-sprite-image-1
 
 #### 思路
 首先，对数字进行审查元素，如下所示  
