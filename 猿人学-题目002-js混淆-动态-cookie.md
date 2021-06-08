@@ -91,4 +91,4 @@ http://match.yuanrenxue.com/match/2
   
   最后验证下生成的 m 参数有没有问题就行了
 
-最后，本文 复现 [js 代码传送门](https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/scripts/js/yuanrenxue/002.js) 和 [python 解题代码传送门](https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/spiders/yuanrenxue/yuanrenxue_002.py)
+最后，本文 复现 [js 代码传送门](https://github.com/LZC6244/scrapy_ddiy/blob/master/scripts/js/yuanrenxue/002.js) 和 [python 解题代码传送门](https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/spiders/yuanrenxue/yuanrenxue_002.py)
