@@ -21,3 +21,4 @@
 - [GlidedSky 爬虫 雪碧图1](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-%E9%9B%AA%E7%A2%A7%E5%9B%BE1)
 - [GlidedSky 爬虫 CSS反爬](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-CSS%E5%8F%8D%E7%88%AC)
 - [GlidedSky 爬虫 字体反爬1](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-%E5%AD%97%E4%BD%93%E5%8F%8D%E7%88%AC1)
+- [GlidedSky 爬虫 字体反爬2](https://github.com/LZC6244/scrapy_ddiy/wiki/GlidedSky-%E7%88%AC%E8%99%AB-%E5%AD%97%E4%BD%93%E5%8F%8D%E7%88%AC2)
