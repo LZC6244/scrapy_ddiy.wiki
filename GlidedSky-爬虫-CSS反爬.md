@@ -14,4 +14,4 @@ http://www.glidedsky.com/level/crawler-css-puzzle-1
 
 **剩下的就不用多说了**
 
-最后，本文代码传送门 [click herer](https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/spiders/GlidedSky/glided_sky_007.py)
+最后，本文代码传送门 [click here](https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/spiders/GlidedSky/glided_sky_007.py)

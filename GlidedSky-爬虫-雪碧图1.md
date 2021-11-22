@@ -38,4 +38,4 @@ http://www.glidedsky.com/level/crawler-sprite-image-1
 
 
 
-最后，本文代码传送门 [click herer](https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/spiders/GlidedSky/glided_sky_006.py)
+最后，本文代码传送门 [click here](https://github.com/LZC6244/scrapy_ddiy/blob/master/scrapy_ddiy/spiders/GlidedSky/glided_sky_006.py)
